@@ -7,4 +7,4 @@
 * Pravljenje score prikaza
 * Prikaz predmeta na slot ekranu 
 
-![](https://raw.githubusercontent.com/MATF-RG19/RG41-s-machine/master/Screenshots/3.gif)
+![3](https://user-images.githubusercontent.com/57068961/71265384-648f0980-2346-11ea-91ec-922c922f4429.gif)
